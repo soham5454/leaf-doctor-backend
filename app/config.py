@@ -9,3 +9,10 @@ ALLOWED_ORIGINS = [
 
 # No default value and never hardcoded. Set it in the environment only.
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+
+MODEL_PATH = os.getenv("MODEL_PATH", "artifacts/model.pt")
+LABELS_PATH = os.getenv("LABELS_PATH", "artifacts/labels.json")
+GUIDANCE_PATH = os.getenv("GUIDANCE_PATH", "artifacts/guidance.json")
+IMAGE_SIZE = int(os.getenv("IMAGE_SIZE", "128"))
+CONFIDENCE_THRESHOLD = float(os.getenv("CONFIDENCE_THRESHOLD", "60"))
+MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "5"))
